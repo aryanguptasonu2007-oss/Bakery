@@ -35,52 +35,18 @@ export default function Entrance({ onEnter }) {
   }
 
   return (
-    <section
-      className="entrance"
-      ref={root}
-      style={{
-        position: 'fixed',
-        inset: 0,
-        width: '100%',
-        height: '100vh',
-        overflow: 'hidden',
-        backgroundImage: "url('/FrontView.png')",
-        backgroundSize: 'cover',
-        backgroundPosition: 'center center',
-        backgroundRepeat: 'no-repeat'
-      }}
-    >
-      <div
-        className="entrance-content"
-        style={{
-          position: 'absolute',
-          inset: 0,
-          width: '100%',
-          height: '100%'
-        }}
-      >
+    <section className="entrance" ref={root}>
+      <img
+        className="entrance-bg"
+        src="/FrontView.png"
+        alt="Cake Cottage By Vaishnavi storefront"
+      />
+
+      <div className="entrance-content">
         <button
           onClick={open}
           aria-label="Welcome"
-          style={{
-            position: 'absolute',
-            left: '50%',
-            top: '68%',
-            transform: 'translate(-50%, -50%)',
-            display: 'flex',
-            alignItems: 'center',
-            gap: '10px',
-            padding: '12px 22px',
-            border: '1px solid rgba(255,255,255,0.8)',
-            borderRadius: '30px',
-            background: 'rgba(75, 101, 111, 0.65)',
-            color: '#fff7eb',
-            fontSize: '14px',
-            letterSpacing: '1px',
-            cursor: 'pointer',
-            backdropFilter: 'blur(5px)',
-            whiteSpace: 'nowrap'
-          }}
+          className="entrance-welcome"
         >
           Welcome
           <ArrowRight size={17} />
@@ -97,14 +63,7 @@ export default function Entrance({ onEnter }) {
               open()
             }
           }}
-          style={{
-            position: 'absolute',
-            left: '39%',
-            top: '32%',
-            width: '27%',
-            height: '62%',
-            cursor: 'pointer'
-          }}
+          className="entrance-door"
         />
       </div>
     </section>
